@@ -1,1 +1,42 @@
-
+{
+  "transform": {
+    "sounds": ["hayata:transform"],
+    "subtitle": "subtitles.hayata.transform"
+  },
+  "land": {
+    "sounds": ["hayata:land"],
+    "subtitle": "subtitles.hayata.land"
+  },
+  "timer_beep": {
+    "sounds": ["hayata:timer_beep"],
+    "subtitle": "subtitles.hayata.timer_beep"
+  },
+  "beam": {
+    "sounds": ["hayata:beam"],
+    "subtitle": "subtitles.hayata.beam"
+  },
+  "slash": {
+    "sounds": ["hayata:slash"],
+    "subtitle": "subtitles.hayata.slash"
+  },
+  "chop": {
+    "sounds": ["hayata:chop"],
+    "subtitle": "subtitles.hayata.chop"
+  },
+  "barrier": {
+    "sounds": ["hayata:barrier"],
+    "subtitle": "subtitles.hayata.barrier"
+  },
+  "teleport": {
+    "sounds": ["hayata:teleport"],
+    "subtitle": "subtitles.hayata.teleport"
+  },
+  "punch": {
+    "sounds": ["hayata:punch"],
+    "subtitle": "subtitles.hayata.punch"
+  },
+  "giant_step": {
+    "sounds": ["hayata:giant_step"],
+    "subtitle": "subtitles.hayata.giant_step"
+  }
+}
